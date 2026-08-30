@@ -8,7 +8,7 @@ Novo repositório público: https://github.com/diego-henrique-vaz/SteamTwoUPD
 
 ## Projeto-base
 
-Este trabalho evolui o projeto público [SteamTwo](https://github.com/DavidSilvaProg/steamtwo). A cópia recebida em ZIP não continha a pasta `.git`; por isso, a procedência é mantida nesta referência e em `docs/base-provenance.md`, enquanto o novo repositório recebe o histórico local desta versão.
+Este trabalho evolui o projeto público [SteamTwo](https://github.com/DavidSilvaProg/steamtwo). A cópia recebida em ZIP não continha a pasta `.git`; por isso, a procedência é mantida nesta referência e em `docs/base-provenance.md`, enquanto o novo repositório recebe histórico próprio desta versão.
 
 ## Funcionalidades
 
