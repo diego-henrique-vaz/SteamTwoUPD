@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.vite/
+coverage/
+*.log
+work/
+docs/evidencias/*.png
