@@ -1,0 +1,27 @@
+Comando:
+psql -h 127.0.0.1 -p 55432 -U steamtwo -d steamtwo -c "SELECT tablename FROM pg_tables WHERE schemaname = 'public' ORDER BY tablename;"
+
+Resultado observado:
+favorites
+game_genres
+game_rankings
+games
+genres
+pgmigrations
+ranking_entries
+ranking_snapshots
+store_listings
+sync_runs
+
+Comando:
+psql -h 127.0.0.1 -p 55432 -U steamtwo -d steamtwo -c "SELECT column_name, data_type, is_nullable FROM information_schema.columns WHERE table_name = 'favorites' ORDER BY ordinal_position;"
+
+Resultado observado:
+column_name | data_type                    | is_nullable
+user_key    | text                         | NO
+game_id     | uuid                         | NO
+created_at  | timestamp with time zone     | NO
+
+Consulta final do fluxo de remoção:
+SELECT count(*) FROM favorites WHERE game_id = '900629a6-3175-4d4a-83fb-3920ab8544ca';
+Resultado: 0

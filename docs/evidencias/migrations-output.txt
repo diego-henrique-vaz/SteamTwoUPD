@@ -1,0 +1,23 @@
+Comandos executados contra uma instância PostgreSQL 17 limpa em `127.0.0.1:55432`:
+
+```text
+pnpm run db:migrate
+MIGRATION 001_create_steamtwo_domain (UP)
+MIGRATION 002_create_favorites (UP)
+Migrations complete!
+
+pnpm run db:rollback
+MIGRATION 002_create_favorites (DOWN)
+DROP TABLE "favorites";
+Migrations complete!
+
+Consulta após rollback:
+to_regclass('public.favorites') = [vazio]
+
+pnpm run db:migrate
+MIGRATION 002_create_favorites (UP)
+Migrations complete!
+
+pnpm run db:seed
+Catálogo demo persistido: 10 jogos.
+```
